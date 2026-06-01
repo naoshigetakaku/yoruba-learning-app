@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoruba Learner - Master the Basics</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Ẹ káàbọ̀! (Welcome)</h1>
+            <p>Start your journey into the Yoruba language.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="categories">
+            <h2>Select a Category</h2>
+            <div class="grid">
+                <button class="category-btn active" data-category="greetings">Greetings</button>
+                <button class="category-btn" data-category="numbers">Numbers</button>
+                <button class="category-btn" data-category="phrases">Common Phrases</button>
+            </div>
+        </section>
+
+        <section id="content-display">
+            <div id="flashcard-container">
+                <div class="flashcard" id="flashcard">
+                    <div class="flashcard-inner">
+                        <div class="flashcard-front">
+                            <h3 id="yoruba-word">Bawo</h3>
+                            <p class="instruction">Click to flip</p>
+                        </div>
+                        <div class="flashcard-back">
+                            <h3 id="english-meaning">Hi!</h3>
+                            <p class="instruction">Click to flip back</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button id="prev-btn">Previous</button>
+                    <button id="next-btn">Next</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz-section">
+            <h2>Test Your Knowledge</h2>
+            <div id="quiz-container">
+                <p id="quiz-question">What is "Hello" in Yoruba?</p>
+                <div id="quiz-options" class="grid">
+                    <!-- Options will be injected here -->
+                </div>
+                <p id="quiz-feedback"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Yoruba Learner App. Created for your GitHub Pages.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
